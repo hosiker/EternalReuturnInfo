@@ -116,4 +116,5 @@
 - 제외: `local.properties` 에 `useCharacterImages=false` 를 추가하고 다시 빌드하면 이미지가 APK에 들어가지 않고 모두 이니셜로 표시됩니다.
 - 쓰지 않는 전신 그림은 `app/src/characterImagesFull/res` 에 보관만 하고 앱에는 넣지 않습니다.
 - 이미지는 자르기와 크기 조절만 하고 색상 변경·합성은 하지 않습니다. 출처 표기는 설정 화면 하단과 스토어 설명에 있습니다.
+- 새 실험체 얼굴 이미지는 팬키트의 `02. Default/이름_Half_00.png` 를 `tools/make_faces.py` 로 잘라 `face_번호.webp` 로 만들어 추가합니다(사용법은 스크립트 첫머리). 번호는 게임 번호이고, 이름은 `util/Characters.kt` 의 `NEW_NAMES` 에 더합니다.
 - 빌드 로그 첫머리에 "실험체 이미지: 포함/제외"가 찍힙니다.

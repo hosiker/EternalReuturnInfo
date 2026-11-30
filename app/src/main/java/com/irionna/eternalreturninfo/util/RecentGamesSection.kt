@@ -147,8 +147,7 @@ class RecentGamesSection(
 
         val code = g.characterNum ?: 0
         val name = Characters.nameOf(activity, code)
-        val appIndex = Characters.appIndexOf(code)
-        if (appIndex != null) CharacterPicker.loadFace(row.rgFace, appIndex) else row.rgFace.setImageDrawable(InitialAvatar.drawable(activity, name))
+        Characters.loadFace(row.rgFace, code)
         row.rgFace.contentDescription = name
 
         row.rgTitle.text = GameLabels.mode(activity, g.matchingMode, g.matchingTeamMode)

@@ -11,9 +11,7 @@ import android.graphics.Typeface
 import com.irionna.eternalreturninfo.R
 import android.widget.Toast
 import com.irionna.eternalreturninfo.retrofit.BoardSingletone
-import com.irionna.eternalreturninfo.util.CharacterPicker
 import com.irionna.eternalreturninfo.util.Characters
-import com.irionna.eternalreturninfo.util.InitialAvatar
 import com.irionna.eternalreturninfo.util.RecentGamesSection
 import com.irionna.eternalreturninfo.util.RecentSearches
 import android.widget.LinearLayout
@@ -241,7 +239,6 @@ class MainFragment : Fragment() {
 
         codes.distinct().sorted().forEach { code ->
             val name = Characters.nameOf(ctx, code)
-            val appIndex = Characters.appIndexOf(code)
             val item = LinearLayout(ctx).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = android.view.Gravity.CENTER_HORIZONTAL
@@ -253,7 +250,7 @@ class MainFragment : Fragment() {
                 circleBackgroundColor = ContextCompat.getColor(ctx, R.color.surface_stroke)
                 contentDescription = name
             }
-            if (appIndex != null) CharacterPicker.loadFace(img, appIndex) else img.setImageDrawable(InitialAvatar.drawable(ctx, name))
+            Characters.loadFace(img, code)
             val label = TextView(ctx).apply {
                 text = name
                 textSize = 11f

@@ -7,9 +7,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.irionna.eternalreturninfo.R
 import com.irionna.eternalreturninfo.databinding.MyprofileItemRecyclerviewBinding
 import com.irionna.eternalreturninfo.retrofit.CharacterStats
-import com.irionna.eternalreturninfo.util.CharacterPicker
 import com.irionna.eternalreturninfo.util.Characters
-import com.irionna.eternalreturninfo.util.InitialAvatar
 
 class MyprofileListAdapter(val dataList:MutableList<CharacterStats>, val characterList:Array<String>) :RecyclerView.Adapter<MyprofileListAdapter.Holder>()  {
 
@@ -39,8 +37,7 @@ class MyprofileListAdapter(val dataList:MutableList<CharacterStats>, val charact
         // 서버가 준 게임 번호를 앱 목록 위치로 바꿔 얼굴 이미지(face_N)를 보여준다. 앱에 이미지가 없는 신규 실험체는 첫 글자 아바타
         val ctx = holder.image.context
         val name = Characters.nameOf(ctx, item.characterCode)
-        val appIndex = Characters.appIndexOf(item.characterCode)
-        if (appIndex != null) CharacterPicker.loadFace(holder.image, appIndex) else holder.image.setImageDrawable(InitialAvatar.drawable(ctx, name))
+        Characters.loadFace(holder.image, item.characterCode)
 
         holder.usages.text = ctx.getString(R.string.stats_games_unit, dataList[position].usages)
         holder.character.text = name
