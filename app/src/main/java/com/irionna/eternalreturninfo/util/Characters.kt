@@ -1,6 +1,8 @@
 package com.irionna.eternalreturninfo.util
 
 import android.content.Context
+import android.widget.ImageView
+import com.irionna.eternalreturninfo.BuildConfig
 import com.irionna.eternalreturninfo.R
 
 /**
@@ -14,10 +16,10 @@ object Characters {
     /** 게임 번호 → 앱 목록 위치. 위치가 같은 번호는 적지 않는다. */
     private val CODE_TO_APP = mapOf(3 to 5, 5 to 7, 7 to 3, 14 to 15, 15 to 14, 16 to 17, 17 to 16)
 
-    /** 앱에 이름·얼굴 이미지가 있는 마지막 게임 번호 (레니). 이보다 큰 번호는 신규 실험체다. */
+    /** 앱 실험체 목록(R.array.characterName)에 있는 마지막 게임 번호 (레니). 이보다 큰 번호는 목록에 없는 신규 실험체다(프로필 선택 목록에는 없다). */
     private const val LAST_APP_CODE = 69
 
-    /** 앱에 이미지가 없는 신규 실험체의 한글 이름 (게임 번호 → 이름, 게임 이름 데이터 기준). 새 실험체가 나오면 여기에 더한다. */
+    /** 앱 목록에 없는 신규 실험체의 한글 이름 (게임 번호 → 이름, 게임 이름 데이터 기준). 새 실험체가 나오면 여기에 더하고, 얼굴 이미지는 face_번호 로 넣는다. */
     private val NEW_NAMES = mapOf(
         70 to "츠바메", 71 to "케네스", 72 to "카티야", 73 to "샬럿", 74 to "다르코", 75 to "르노어",
         76 to "가넷", 77 to "유민", 78 to "히스이", 79 to "유스티나", 80 to "이슈트반", 81 to "니아",
@@ -27,6 +29,27 @@ object Characters {
 
     /** 서버가 준 번호에 해당하는 앱 목록 위치. 앱에 없는 신규 실험체면 null. */
     fun appIndexOf(code: Int): Int? = if (code in 1..LAST_APP_CODE) CODE_TO_APP[code] ?: code else null
+
+    /**
+     * 서버가 준 번호의 실험체 얼굴을 그린다. 앱 목록의 실험체는 얼굴 이미지(face_위치), 신규 실험체(70번 이상)는 face_번호.
+     * 이미지가 없거나 이미지를 앱에 넣지 않은 빌드면 이름 첫 글자 아바타.
+     */
+    fun loadFace(imageView: ImageView, code: Int) {
+        val ctx = imageView.context
+        val appIndex = appIndexOf(code)
+        if (appIndex != null) {
+            CharacterPicker.loadFace(imageView, appIndex)
+            return
+        }
+        if (BuildConfig.USE_CHARACTER_IMAGES) {
+            val id = ctx.resources.getIdentifier("face_$code", "drawable", ctx.packageName)
+            if (id != 0) {
+                imageView.setImageResource(id)
+                return
+            }
+        }
+        imageView.setImageDrawable(InitialAvatar.drawable(ctx, nameOf(ctx, code)))
+    }
 
     /** 화면에 쓸 이름. 앱 목록 → 신규 이름표 → "#번호" 순서. */
     fun nameOf(context: Context, code: Int): String {
