@@ -54,6 +54,44 @@
       }
     },
 
+    // 추천 빌드(버전 29 후보): 읽기는 로그인한 사용자 누구나. 글(post)과 같은 방식이다.
+    //  - 새 빌드 작성(author = 내 uid)과 내 빌드 삭제만 노드 단위로 허용하고, 수정은 필드 단위로 작성자에게만 허용한다.
+    //  - routeCode 는 게임의 루트 공유 코드를 그대로 담는 문자열이다. 형식은 해석하지 않고 길이만 제한한다.
+    //  - 이미지·아이콘은 저장하지 않는다 (이름만 문자열로). 게임 데이터의 아이템 이름을 쓰더라도 길이 제한 안의 글자뿐이다.
+    "build": {
+      ".read": "auth != null",
+      ".indexOn": ["character", "date", "author"],
+      "$buildId": {
+        ".write": "auth != null && ((!data.exists() && newData.child('author').val() === auth.uid) || (data.exists() && !newData.exists() && data.child('author').val() === auth.uid))",
+        ".validate": "newData.hasChildren(['id', 'author', 'character', 'weapon', 'title', 'date'])",
+
+        "id":        { ".validate": "newData.isString() && newData.val().length <= 64" },
+        "author":    { ".validate": "newData.isString() && newData.val().length <= 128" },
+        "date":      { ".validate": "newData.isNumber()" },
+
+        "character": { ".write": "auth != null && data.parent().child('author').val() === auth.uid", ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 500" },
+        "weapon":    { ".write": "auth != null && data.parent().child('author').val() === auth.uid", ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 30" },
+        "title":     { ".write": "auth != null && data.parent().child('author').val() === auth.uid", ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 40" },
+        "desc":      { ".write": "auth != null && data.parent().child('author').val() === auth.uid", ".validate": "newData.isString() && newData.val().length <= 1000" },
+        "routeCode": { ".write": "auth != null && data.parent().child('author').val() === auth.uid", ".validate": "newData.isString() && newData.val().length <= 200" },
+
+        // 장비 이름 목록 (순서대로, 최대 12개, 각 30자 이내의 글자)
+        "items": {
+          ".write": "auth != null && data.parent().child('author').val() === auth.uid",
+          "$i": { ".validate": "$i.matches(/^([0-9]|1[01])$/) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 30" }
+        },
+
+        // 신고: 누구나 본인 uid 로 한 건씩 추가한다 (글 신고와 같다).
+        "report": {
+          "$reportId": {
+            ".write": "auth != null && !data.exists() && newData.child('uid').val() === auth.uid"
+          }
+        },
+
+        "$other": { ".validate": "false" }
+      }
+    },
+
     // 차단 목록: blocks/내uid/차단한사람uid = true. 본인만 읽고 쓰며(해제는 값을 지우는 것), 자기 자신은 차단할 수 없다.
     // 서버는 이 목록을 채팅 규칙에서 읽어 쓰므로, 차단은 상대가 앱을 고쳐 써도 우회할 수 없다.
     "blocks": {

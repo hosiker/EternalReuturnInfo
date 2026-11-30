@@ -182,6 +182,30 @@ await t('올린 신고를 고치거나 지우지 못한다', async () => {
 await t('처리 기록(moderationLog)은 앱에서 읽지 못한다', () => assertFails(get(ref(db(C), 'moderationLog'))));
 await t('처리 기록(moderationLog)은 앱에서 쓰지 못한다', () => assertFails(push(ref(db(C), 'moderationLog'), { ref: 'x', action: 'none', note: 'x', at: 1 })));
 
+// 추천 빌드 (build)
+const bld = (o = {}) => ({ id: 'b1', author: B, character: 12, weapon: '단검', title: '기본 빌드', desc: '설명', routeCode: 'CODE-123', items: ['a', 'b'], date: 1700000000000, ...o });
+await t('비로그인은 build 를 못 읽는다', () => assertFails(get(ref(db(null), 'build'))));
+await t('로그인 사용자는 build 를 읽는다', () => assertSucceeds(get(ref(db(C), 'build'))));
+await t('본인 uid 를 author 로 빌드를 올린다', () => assertSucceeds(set(ref(db(B), 'build/b1'), bld())));
+await t('routeCode·desc·items 없이도 올린다', async () => { const o = bld({ id: 'b2' }); delete o.routeCode; delete o.desc; delete o.items; await assertSucceeds(set(ref(db(B), 'build/b2'), o)); });
+await t('남의 uid 를 author 로 올리지 못한다', () => assertFails(set(ref(db(C), 'build/b3'), bld({ id: 'b3', author: B }))));
+await t('필수 항목(title)이 없으면 못 올린다', async () => { const o = bld({ id: 'b4' }); delete o.title; await assertFails(set(ref(db(B), 'build/b4'), o)); });
+await t('제목이 40자를 넘으면 못 올린다', () => assertFails(set(ref(db(B), 'build/b5'), bld({ id: 'b5', title: 'x'.repeat(41) }))));
+await t('루트 코드가 200자를 넘으면 못 올린다', () => assertFails(set(ref(db(B), 'build/b6'), bld({ id: 'b6', routeCode: 'x'.repeat(201) }))));
+await t('설명이 1000자를 넘으면 못 올린다', () => assertFails(set(ref(db(B), 'build/b7'), bld({ id: 'b7', desc: 'x'.repeat(1001) }))));
+await t('장비가 12개를 넘으면 못 올린다', () => assertFails(set(ref(db(B), 'build/b8'), bld({ id: 'b8', items: Array.from({ length: 13 }, (_, i) => 'i' + i) }))));
+await t('실험체 번호가 범위를 벗어나면 못 올린다', () => assertFails(set(ref(db(B), 'build/b9'), bld({ id: 'b9', character: 0 }))));
+await t('모르는 항목을 끼워 넣지 못한다', () => assertFails(set(ref(db(B), 'build/b10'), bld({ id: 'b10', imageUrl: 'http://x' }))));
+await t('작성자는 제목·코드를 수정한다', () => assertSucceeds(update(ref(db(B), 'build/b1'), { title: '새 제목', routeCode: 'NEW' })));
+await t('수정해도 검증은 유지된다', () => assertFails(update(ref(db(B), 'build/b1'), { title: '' })));
+await t('남은 빌드를 수정하지 못한다', () => assertFails(update(ref(db(C), 'build/b1'), { title: 'x' })));
+await t('작성자도 author 는 못 바꾼다', () => assertFails(update(ref(db(B), 'build/b1'), { author: C })));
+await t('작성자도 date 는 못 바꾼다', () => assertFails(update(ref(db(B), 'build/b1'), { date: 1 })));
+await t('남은 빌드를 지우지 못한다', () => assertFails(remove(ref(db(C), 'build/b1'))));
+await t('누구나 빌드를 신고한다 (본인 uid)', () => assertSucceeds(push(ref(db(C), 'build/b1/report'), { uid: C })));
+await t('남의 uid 로 신고하지 못한다', () => assertFails(push(ref(db(C), 'build/b1/report'), { uid: A })));
+await t('작성자는 자기 빌드를 지운다', () => assertSucceeds(remove(ref(db(B), 'build/b2'))));
+
 console.log(`\n${pass} passed, ${fail} failed`);
 await env.cleanup();
 process.exit(fail ? 1 : 0);
