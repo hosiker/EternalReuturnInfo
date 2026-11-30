@@ -1,5 +1,5 @@
 {
- "generatedAt": 1795984421052,
+ "generatedAt": 1796027223149,
  "items": [
   {
    "id": "amcaOtq8mLg",
@@ -26,15 +26,15 @@
    "isShort": true
   },
   {
-   "id": "rXqP5o8JxcU",
-   "title": "시즌 13 스킨 평가 #이터널리턴 #shorts",
-   "thumbnail": "https://i.ytimg.com/vi/rXqP5o8JxcU/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "TkFTgvC-iNc",
    "title": "이터널리턴] 님블이 원하는 평 원딜",
    "thumbnail": "https://i.ytimg.com/vi/TkFTgvC-iNc/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "rXqP5o8JxcU",
+   "title": "시즌 13 스킨 평가 #이터널리턴 #shorts",
+   "thumbnail": "https://i.ytimg.com/vi/rXqP5o8JxcU/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -48,12 +48,6 @@
    "title": "이터널리턴] 메스가키 샬럿을 만나다",
    "thumbnail": "https://i.ytimg.com/vi/4ESOooP5-Fw/mqdefault.jpg",
    "isShort": false
-  },
-  {
-   "id": "wpe0PpxzQes",
-   "title": "레니식 교감",
-   "thumbnail": "https://i.ytimg.com/vi/wpe0PpxzQes/mqdefault.jpg",
-   "isShort": true
   },
   {
    "id": "qfXs36fnFuU",
@@ -92,21 +86,27 @@
    "isShort": false
   },
   {
-   "id": "yPcO6Jl7N_Q",
-   "title": "이터널리턴] 타이밍 레전드",
-   "thumbnail": "https://i.ytimg.com/vi/yPcO6Jl7N_Q/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "NDK9KLf-4WY",
    "title": "이터널리턴 클립 모음집 140",
    "thumbnail": "https://i.ytimg.com/vi/NDK9KLf-4WY/mqdefault.jpg",
    "isShort": false
   },
   {
+   "id": "yPcO6Jl7N_Q",
+   "title": "이터널리턴] 타이밍 레전드",
+   "thumbnail": "https://i.ytimg.com/vi/yPcO6Jl7N_Q/mqdefault.jpg",
+   "isShort": true
+  },
+  {
    "id": "qM4O2dE0mCk",
    "title": "상급근딜 자존심 대결",
    "thumbnail": "https://i.ytimg.com/vi/qM4O2dE0mCk/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "RKzwvdQY8uA",
+   "title": "이터널리턴 클립 모음집 135",
+   "thumbnail": "https://i.ytimg.com/vi/RKzwvdQY8uA/mqdefault.jpg",
    "isShort": true
   },
   {
