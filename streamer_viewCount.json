@@ -1,10 +1,16 @@
 {
- "generatedAt": 1796815662495,
+ "generatedAt": 1796871917648,
  "items": [
   {
    "id": "u0MvBlduWLk",
    "title": "이터널리턴 춤 원본 9",
    "thumbnail": "https://i.ytimg.com/vi/u0MvBlduWLk/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "0Uc54nkMyjA",
+   "title": "신기한 거 보여준다는 에이든??? (다음장에있음)",
+   "thumbnail": "https://i.ytimg.com/vi/0Uc54nkMyjA/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -114,12 +120,6 @@
    "title": "럼블 아웃을 만나보세요! #이터널리턴 #시즌13 #신규모드",
    "thumbnail": "https://i.ytimg.com/vi/MRZ9aGC54Vc/mqdefault.jpg",
    "isShort": true
-  },
-  {
-   "id": "fShBOgPXGgs",
-   "title": "실험체를 잘 골라야 티어가 높아집니다ㅣ이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/fShBOgPXGgs/mqdefault.jpg",
-   "isShort": false
   }
  ]
 }
