@@ -1,5 +1,5 @@
 {
- "generatedAt": 1796942966187,
+ "generatedAt": 1797001836506,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -29,12 +29,6 @@
    "id": "q9uzhmHQZU4",
    "title": "신규 캐릭터 메이사 미리보기",
    "thumbnail": "https://i.ytimg.com/vi/q9uzhmHQZU4/mqdefault.jpg",
-   "isShort": false
-  },
-  {
-   "id": "4ESOooP5-Fw",
-   "title": "이터널리턴] 메스가키 샬럿을 만나다",
-   "thumbnail": "https://i.ytimg.com/vi/4ESOooP5-Fw/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -92,21 +86,9 @@
    "isShort": false
   },
   {
-   "id": "qfXs36fnFuU",
-   "title": "이단 추적 개시! #이터널리턴 #시즌13 #글로리",
-   "thumbnail": "https://i.ytimg.com/vi/qfXs36fnFuU/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "8U8wnPYKtE4",
    "title": "벡터 게이트 #이터널리턴 #라우라 #shorts",
    "thumbnail": "https://i.ytimg.com/vi/8U8wnPYKtE4/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "yPcO6Jl7N_Q",
-   "title": "이터널리턴] 타이밍 레전드",
-   "thumbnail": "https://i.ytimg.com/vi/yPcO6Jl7N_Q/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -116,10 +98,28 @@
    "isShort": true
   },
   {
+   "id": "yPcO6Jl7N_Q",
+   "title": "이터널리턴] 타이밍 레전드",
+   "thumbnail": "https://i.ytimg.com/vi/yPcO6Jl7N_Q/mqdefault.jpg",
+   "isShort": true
+  },
+  {
    "id": "MRZ9aGC54Vc",
    "title": "럼블 아웃을 만나보세요! #이터널리턴 #시즌13 #신규모드",
    "thumbnail": "https://i.ytimg.com/vi/MRZ9aGC54Vc/mqdefault.jpg",
    "isShort": true
+  },
+  {
+   "id": "fShBOgPXGgs",
+   "title": "실험체를 잘 골라야 티어가 높아집니다ㅣ이터널리턴",
+   "thumbnail": "https://i.ytimg.com/vi/fShBOgPXGgs/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "Q6UsDKyZU5k",
+   "title": "이터널리턴 클립 모음집 137",
+   "thumbnail": "https://i.ytimg.com/vi/Q6UsDKyZU5k/mqdefault.jpg",
+   "isShort": false
   }
  ]
 }
