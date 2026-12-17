@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797486890691,
+ "generatedAt": 1797512960302,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -32,6 +32,12 @@
    "isShort": true
   },
   {
+   "id": "q9uzhmHQZU4",
+   "title": "신규 캐릭터 메이사 미리보기",
+   "thumbnail": "https://i.ytimg.com/vi/q9uzhmHQZU4/mqdefault.jpg",
+   "isShort": false
+  },
+  {
    "id": "59HP1YYDzBA",
    "title": "이터널리턴] 쌍무 십일홍",
    "thumbnail": "https://i.ytimg.com/vi/59HP1YYDzBA/mqdefault.jpg",
@@ -56,15 +62,15 @@
    "isShort": true
   },
   {
-   "id": "svFAWZmLV0k",
-   "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
-   "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
-   "isShort": false
-  },
-  {
    "id": "T3seJCfD_hA",
    "title": "[MV] 이터널 리턴 - 붉은 머리 [빅뱅 - 붉은 노을]",
    "thumbnail": "https://i.ytimg.com/vi/T3seJCfD_hA/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "svFAWZmLV0k",
+   "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
+   "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -86,15 +92,15 @@
    "isShort": false
   },
   {
-   "id": "M76H5hRhdDU",
-   "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
-   "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "8U8wnPYKtE4",
    "title": "벡터 게이트 #이터널리턴 #라우라 #shorts",
    "thumbnail": "https://i.ytimg.com/vi/8U8wnPYKtE4/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "M76H5hRhdDU",
+   "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
+   "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -110,15 +116,9 @@
    "isShort": false
   },
   {
-   "id": "SASe81NzQm8",
-   "title": "얀의 눈물 / [이터널 리턴]",
-   "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "L4Asre2Tv84",
-   "title": "이터널리턴 클립 모음집 139",
-   "thumbnail": "https://i.ytimg.com/vi/L4Asre2Tv84/mqdefault.jpg",
+   "id": "m1oU1WYspIg",
+   "title": "12월 23일 콜라보 시작! 이터널 리턴 X DJMAX RESPECT Vㅣ내 손을 잡아봐. 이터널 리턴을 하게 될 거야.",
+   "thumbnail": "https://i.ytimg.com/vi/m1oU1WYspIg/mqdefault.jpg",
    "isShort": true
   }
  ]
