@@ -1,16 +1,10 @@
 {
- "generatedAt": 1797545246401,
+ "generatedAt": 1797571602425,
  "items": [
   {
    "id": "u0MvBlduWLk",
    "title": "이터널리턴 춤 원본 9",
    "thumbnail": "https://i.ytimg.com/vi/u0MvBlduWLk/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "Y-GUtlyZIy8",
-   "title": "눈이 멀었다고 앞을 볼 수 없는 건 아니지. #이터널리턴 #시즌13 #신규캐릭터",
-   "thumbnail": "https://i.ytimg.com/vi/Y-GUtlyZIy8/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -62,6 +56,12 @@
    "isShort": true
   },
   {
+   "id": "dSxWl5WGpaE",
+   "title": "신입생인가요? #이터널리턴 #시즌13 #신규스킨",
+   "thumbnail": "https://i.ytimg.com/vi/dSxWl5WGpaE/mqdefault.jpg",
+   "isShort": true
+  },
+  {
    "id": "T3seJCfD_hA",
    "title": "[MV] 이터널 리턴 - 붉은 머리 [빅뱅 - 붉은 노을]",
    "thumbnail": "https://i.ytimg.com/vi/T3seJCfD_hA/mqdefault.jpg",
@@ -72,12 +72,6 @@
    "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
    "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
    "isShort": false
-  },
-  {
-   "id": "dSxWl5WGpaE",
-   "title": "신입생인가요? #이터널리턴 #시즌13 #신규스킨",
-   "thumbnail": "https://i.ytimg.com/vi/dSxWl5WGpaE/mqdefault.jpg",
-   "isShort": true
   },
   {
    "id": "2FsOdLJGn98",
@@ -110,15 +104,21 @@
    "isShort": true
   },
   {
-   "id": "fShBOgPXGgs",
-   "title": "실험체를 잘 골라야 티어가 높아집니다ㅣ이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/fShBOgPXGgs/mqdefault.jpg",
-   "isShort": false
+   "id": "0QiXtG0aGkg",
+   "title": "이터널리턴] 부거 하지마!",
+   "thumbnail": "https://i.ytimg.com/vi/0QiXtG0aGkg/mqdefault.jpg",
+   "isShort": true
   },
   {
    "id": "m1oU1WYspIg",
    "title": "12월 23일 콜라보 시작! 이터널 리턴 X DJMAX RESPECT Vㅣ내 손을 잡아봐. 이터널 리턴을 하게 될 거야.",
    "thumbnail": "https://i.ytimg.com/vi/m1oU1WYspIg/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "SASe81NzQm8",
+   "title": "얀의 눈물 / [이터널 리턴]",
+   "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
    "isShort": true
   }
  ]
