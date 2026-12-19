@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797700112578,
+ "generatedAt": 1797715275319,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -23,6 +23,12 @@
    "id": "q9uzhmHQZU4",
    "title": "신규 캐릭터 메이사 미리보기",
    "thumbnail": "https://i.ytimg.com/vi/q9uzhmHQZU4/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "CQSZXhwcLkU",
+   "title": "[이터널 리턴 OST] Lilygarden - REMEDY (반설희)ㅣ이터널 리턴 x DJMAX RESPECT V 콜라보",
+   "thumbnail": "https://i.ytimg.com/vi/CQSZXhwcLkU/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -114,12 +120,6 @@
    "title": "\"한동규, 코렐라인 너프시켜\"",
    "thumbnail": "https://i.ytimg.com/vi/jimmBGata0A/mqdefault.jpg",
    "isShort": false
-  },
-  {
-   "id": "SrV1UYG8_J0",
-   "title": "아이작이 살아남은 이유 #이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/SrV1UYG8_J0/mqdefault.jpg",
-   "isShort": true
   }
  ]
 }

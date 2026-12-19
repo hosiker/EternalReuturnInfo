@@ -1,6 +1,12 @@
 {
- "generatedAt": 1797700112578,
+ "generatedAt": 1797715275319,
  "items": [
+  {
+   "id": "BcvkmHLSzgA",
+   "title": "뎁마의, 뎁마에 의한, 뎁마를 위한",
+   "thumbnail": "https://i.ytimg.com/vi/BcvkmHLSzgA/mqdefault.jpg",
+   "isShort": false
+  },
   {
    "id": "7jttfP9oGfo",
    "title": "상급근딜 장현우 - 응선생 하이라이트",
@@ -113,12 +119,6 @@
    "id": "tk-aYeagYvo",
    "title": "이터니티(였던) 영애 [이터널리턴]",
    "thumbnail": "https://i.ytimg.com/vi/tk-aYeagYvo/mqdefault.jpg",
-   "isShort": false
-  },
-  {
-   "id": "ybZYUquIJyg",
-   "title": "이터널리턴) 방송 설정 테스트6",
-   "thumbnail": "https://i.ytimg.com/vi/ybZYUquIJyg/mqdefault.jpg",
    "isShort": false
   }
  ]
