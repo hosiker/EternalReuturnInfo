@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797657341522,
+ "generatedAt": 1797682362991,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -56,21 +56,15 @@
    "isShort": true
   },
   {
-   "id": "dSxWl5WGpaE",
-   "title": "신입생인가요? #이터널리턴 #시즌13 #신규스킨",
-   "thumbnail": "https://i.ytimg.com/vi/dSxWl5WGpaE/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "svFAWZmLV0k",
    "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
    "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
    "isShort": false
   },
   {
-   "id": "2FsOdLJGn98",
-   "title": "괴렘은 실존한다 #이리 #게임 #이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/2FsOdLJGn98/mqdefault.jpg",
+   "id": "dSxWl5WGpaE",
+   "title": "신입생인가요? #이터널리턴 #시즌13 #신규스킨",
+   "thumbnail": "https://i.ytimg.com/vi/dSxWl5WGpaE/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -80,15 +74,15 @@
    "isShort": false
   },
   {
-   "id": "8U8wnPYKtE4",
-   "title": "벡터 게이트 #이터널리턴 #라우라 #shorts",
-   "thumbnail": "https://i.ytimg.com/vi/8U8wnPYKtE4/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "M76H5hRhdDU",
    "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
    "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "QK0ZY9xpC50",
+   "title": "[ER] DIE IN | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/QK0ZY9xpC50/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -120,6 +114,12 @@
    "title": "이터널리턴 클립 모음집 139",
    "thumbnail": "https://i.ytimg.com/vi/L4Asre2Tv84/mqdefault.jpg",
    "isShort": true
+  },
+  {
+   "id": "jimmBGata0A",
+   "title": "\"한동규, 코렐라인 너프시켜\"",
+   "thumbnail": "https://i.ytimg.com/vi/jimmBGata0A/mqdefault.jpg",
+   "isShort": false
   }
  ]
 }
