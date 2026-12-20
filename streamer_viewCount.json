@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797743069534,
+ "generatedAt": 1797769273007,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -23,6 +23,12 @@
    "id": "CQSZXhwcLkU",
    "title": "[이터널 리턴 OST] Lilygarden - REMEDY (반설희)ㅣ이터널 리턴 x DJMAX RESPECT V 콜라보",
    "thumbnail": "https://i.ytimg.com/vi/CQSZXhwcLkU/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "LLMzlVtc1kg",
+   "title": "치와와든 도베르만이든 그냥 귀여운 여우신님ㅋㅋㅋㅋ",
+   "thumbnail": "https://i.ytimg.com/vi/LLMzlVtc1kg/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -68,6 +74,12 @@
    "isShort": true
   },
   {
+   "id": "QK0ZY9xpC50",
+   "title": "[ER] DIE IN | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/QK0ZY9xpC50/mqdefault.jpg",
+   "isShort": true
+  },
+  {
    "id": "aQfiJZxicaY",
    "title": "기사의 가장 중요한 덕목은... #이터널리턴 #시즌13 #신규스킨",
    "thumbnail": "https://i.ytimg.com/vi/aQfiJZxicaY/mqdefault.jpg",
@@ -77,12 +89,6 @@
    "id": "M76H5hRhdDU",
    "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
    "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "QK0ZY9xpC50",
-   "title": "[ER] DIE IN | ER x DMRV",
-   "thumbnail": "https://i.ytimg.com/vi/QK0ZY9xpC50/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -104,21 +110,15 @@
    "isShort": true
   },
   {
-   "id": "L4Asre2Tv84",
-   "title": "이터널리턴 클립 모음집 139",
-   "thumbnail": "https://i.ytimg.com/vi/L4Asre2Tv84/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "jimmBGata0A",
-   "title": "\"한동규, 코렐라인 너프시켜\"",
-   "thumbnail": "https://i.ytimg.com/vi/jimmBGata0A/mqdefault.jpg",
+   "id": "MCJcoigdNPk",
+   "title": "Clear? Fail? | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
    "isShort": false
   },
   {
-   "id": "SrV1UYG8_J0",
-   "title": "아이작이 살아남은 이유 #이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/SrV1UYG8_J0/mqdefault.jpg",
+   "id": "L4Asre2Tv84",
+   "title": "이터널리턴 클립 모음집 139",
+   "thumbnail": "https://i.ytimg.com/vi/L4Asre2Tv84/mqdefault.jpg",
    "isShort": true
   }
  ]
