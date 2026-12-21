@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797802706443,
+ "generatedAt": 1797831825031,
  "items": [
   {
    "id": "u0MvBlduWLk",
@@ -26,12 +26,6 @@
    "isShort": true
   },
   {
-   "id": "LLMzlVtc1kg",
-   "title": "치와와든 도베르만이든 그냥 귀여운 여우신님ㅋㅋㅋㅋ",
-   "thumbnail": "https://i.ytimg.com/vi/LLMzlVtc1kg/mqdefault.jpg",
-   "isShort": false
-  },
-  {
    "id": "59HP1YYDzBA",
    "title": "이터널리턴] 쌍무 십일홍",
    "thumbnail": "https://i.ytimg.com/vi/59HP1YYDzBA/mqdefault.jpg",
@@ -50,16 +44,10 @@
    "isShort": true
   },
   {
-   "id": "NDK9KLf-4WY",
-   "title": "이터널리턴 클립 모음집 140",
-   "thumbnail": "https://i.ytimg.com/vi/NDK9KLf-4WY/mqdefault.jpg",
-   "isShort": false
-  },
-  {
-   "id": "svFAWZmLV0k",
-   "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
-   "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
-   "isShort": false
+   "id": "QK0ZY9xpC50",
+   "title": "[ER] DIE IN | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/QK0ZY9xpC50/mqdefault.jpg",
+   "isShort": true
   },
   {
    "id": "3FbnJ7rUQBk",
@@ -68,10 +56,10 @@
    "isShort": true
   },
   {
-   "id": "QK0ZY9xpC50",
-   "title": "[ER] DIE IN | ER x DMRV",
-   "thumbnail": "https://i.ytimg.com/vi/QK0ZY9xpC50/mqdefault.jpg",
-   "isShort": true
+   "id": "NDK9KLf-4WY",
+   "title": "이터널리턴 클립 모음집 140",
+   "thumbnail": "https://i.ytimg.com/vi/NDK9KLf-4WY/mqdefault.jpg",
+   "isShort": false
   },
   {
    "id": "dSxWl5WGpaE",
@@ -80,9 +68,21 @@
    "isShort": true
   },
   {
+   "id": "svFAWZmLV0k",
+   "title": "TS 이즈리얼 출시 #게임 #이터널리턴 #메이사 #신캐",
+   "thumbnail": "https://i.ytimg.com/vi/svFAWZmLV0k/mqdefault.jpg",
+   "isShort": false
+  },
+  {
    "id": "aQfiJZxicaY",
    "title": "기사의 가장 중요한 덕목은... #이터널리턴 #시즌13 #신규스킨",
    "thumbnail": "https://i.ytimg.com/vi/aQfiJZxicaY/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "MCJcoigdNPk",
+   "title": "Clear? Fail? | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -90,12 +90,6 @@
    "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
    "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
    "isShort": true
-  },
-  {
-   "id": "MCJcoigdNPk",
-   "title": "Clear? Fail? | ER x DMRV",
-   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
-   "isShort": false
   },
   {
    "id": "m1oU1WYspIg",
@@ -120,6 +114,12 @@
    "title": "\"한동규, 코렐라인 너프시켜\"",
    "thumbnail": "https://i.ytimg.com/vi/jimmBGata0A/mqdefault.jpg",
    "isShort": false
+  },
+  {
+   "id": "SrV1UYG8_J0",
+   "title": "아이작이 살아남은 이유 #이터널리턴",
+   "thumbnail": "https://i.ytimg.com/vi/SrV1UYG8_J0/mqdefault.jpg",
+   "isShort": true
   }
  ]
 }
