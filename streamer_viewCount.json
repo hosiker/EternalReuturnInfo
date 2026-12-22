@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797899916580,
+ "generatedAt": 1797948319905,
  "items": [
   {
    "id": "CQSZXhwcLkU",
@@ -50,6 +50,12 @@
    "isShort": true
   },
   {
+   "id": "MCJcoigdNPk",
+   "title": "Clear? Fail? | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
+   "isShort": false
+  },
+  {
    "id": "3FbnJ7rUQBk",
    "title": "이터널리턴 클립 모음집 141",
    "thumbnail": "https://i.ytimg.com/vi/3FbnJ7rUQBk/mqdefault.jpg",
@@ -74,12 +80,6 @@
    "isShort": false
   },
   {
-   "id": "MCJcoigdNPk",
-   "title": "Clear? Fail? | ER x DMRV",
-   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
-   "isShort": false
-  },
-  {
    "id": "aQfiJZxicaY",
    "title": "기사의 가장 중요한 덕목은... #이터널리턴 #시즌13 #신규스킨",
    "thumbnail": "https://i.ytimg.com/vi/aQfiJZxicaY/mqdefault.jpg",
@@ -89,6 +89,12 @@
    "id": "M76H5hRhdDU",
    "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
    "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "GoZFkt9rGtU",
+   "title": "에이든은 반드시 '이걸' 해줘야 합니다",
+   "thumbnail": "https://i.ytimg.com/vi/GoZFkt9rGtU/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -113,12 +119,6 @@
    "id": "SrV1UYG8_J0",
    "title": "아이작이 살아남은 이유 #이터널리턴",
    "thumbnail": "https://i.ytimg.com/vi/SrV1UYG8_J0/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "ln1RtwO_dpA",
-   "title": "역대급 이모티콘이 나왔습니다 #게임 #이터널리턴 #에스텔",
-   "thumbnail": "https://i.ytimg.com/vi/ln1RtwO_dpA/mqdefault.jpg",
    "isShort": true
   }
  ]
