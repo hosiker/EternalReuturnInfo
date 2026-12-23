@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798005798349,
+ "generatedAt": 1798033911137,
  "items": [
   {
    "id": "CQSZXhwcLkU",
@@ -80,21 +80,27 @@
    "isShort": false
   },
   {
-   "id": "aQfiJZxicaY",
-   "title": "기사의 가장 중요한 덕목은... #이터널리턴 #시즌13 #신규스킨",
-   "thumbnail": "https://i.ytimg.com/vi/aQfiJZxicaY/mqdefault.jpg",
-   "isShort": false
-  },
-  {
    "id": "y8IsPXkhjwM",
    "title": "Burning Line [이터널리턴 Super Masters OST] l 유즈하 리코(Yuzuha Riko) x 사키하네 후야(Sakihane Huya)",
    "thumbnail": "https://i.ytimg.com/vi/y8IsPXkhjwM/mqdefault.jpg",
    "isShort": false
   },
   {
+   "id": "aQfiJZxicaY",
+   "title": "기사의 가장 중요한 덕목은... #이터널리턴 #시즌13 #신규스킨",
+   "thumbnail": "https://i.ytimg.com/vi/aQfiJZxicaY/mqdefault.jpg",
+   "isShort": false
+  },
+  {
    "id": "M76H5hRhdDU",
    "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
    "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "LHoYRNwUG8Y",
+   "title": "[이터널 리턴] 키오스크로 위인을 부를 수 있다",
+   "thumbnail": "https://i.ytimg.com/vi/LHoYRNwUG8Y/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -113,12 +119,6 @@
    "id": "SASe81NzQm8",
    "title": "얀의 눈물 / [이터널 리턴]",
    "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "SrV1UYG8_J0",
-   "title": "아이작이 살아남은 이유 #이터널리턴",
-   "thumbnail": "https://i.ytimg.com/vi/SrV1UYG8_J0/mqdefault.jpg",
    "isShort": true
   }
  ]
