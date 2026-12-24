@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798092528004,
+ "generatedAt": 1798120558511,
  "items": [
   {
    "id": "CQSZXhwcLkU",
@@ -44,15 +44,15 @@
    "isShort": true
   },
   {
-   "id": "MCJcoigdNPk",
-   "title": "Clear? Fail? | ER x DMRV",
-   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
-   "isShort": false
-  },
-  {
    "id": "y8IsPXkhjwM",
    "title": "Burning Line [이터널리턴 Super Masters OST] l 유즈하 리코(Yuzuha Riko) x 사키하네 후야(Sakihane Huya)",
    "thumbnail": "https://i.ytimg.com/vi/y8IsPXkhjwM/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "MCJcoigdNPk",
+   "title": "Clear? Fail? | ER x DMRV",
+   "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
    "isShort": false
   },
   {
@@ -116,10 +116,10 @@
    "isShort": true
   },
   {
-   "id": "SASe81NzQm8",
-   "title": "얀의 눈물 / [이터널 리턴]",
-   "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
-   "isShort": true
+   "id": "lvTHXP2bwKc",
+   "title": "[MV] 이터널 리턴 - 꿈꾸던 스킨을 받았나요? (원곡 : 꿈꾸던 어른이 되었나요?)",
+   "thumbnail": "https://i.ytimg.com/vi/lvTHXP2bwKc/mqdefault.jpg",
+   "isShort": false
   }
  ]
 }
