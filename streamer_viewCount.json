@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798066720685,
+ "generatedAt": 1798092528004,
  "items": [
   {
    "id": "CQSZXhwcLkU",
@@ -44,18 +44,6 @@
    "isShort": true
   },
   {
-   "id": "59HP1YYDzBA",
-   "title": "이터널리턴] 쌍무 십일홍",
-   "thumbnail": "https://i.ytimg.com/vi/59HP1YYDzBA/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "Omr73BebV_w",
-   "title": "전형적인 쇼타 사냥꾼 #이터널리턴 #이리 #메이사 #선한영향력",
-   "thumbnail": "https://i.ytimg.com/vi/Omr73BebV_w/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "MCJcoigdNPk",
    "title": "Clear? Fail? | ER x DMRV",
    "thumbnail": "https://i.ytimg.com/vi/MCJcoigdNPk/mqdefault.jpg",
@@ -68,10 +56,16 @@
    "isShort": false
   },
   {
-   "id": "NDK9KLf-4WY",
-   "title": "이터널리턴 클립 모음집 140",
-   "thumbnail": "https://i.ytimg.com/vi/NDK9KLf-4WY/mqdefault.jpg",
-   "isShort": false
+   "id": "59HP1YYDzBA",
+   "title": "이터널리턴] 쌍무 십일홍",
+   "thumbnail": "https://i.ytimg.com/vi/59HP1YYDzBA/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "Omr73BebV_w",
+   "title": "전형적인 쇼타 사냥꾼 #이터널리턴 #이리 #메이사 #선한영향력",
+   "thumbnail": "https://i.ytimg.com/vi/Omr73BebV_w/mqdefault.jpg",
+   "isShort": true
   },
   {
    "id": "3FbnJ7rUQBk",
@@ -98,15 +92,15 @@
    "isShort": true
   },
   {
-   "id": "M76H5hRhdDU",
-   "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
-   "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
-   "isShort": true
-  },
-  {
    "id": "LHoYRNwUG8Y",
    "title": "[이터널 리턴] 키오스크로 위인을 부를 수 있다",
    "thumbnail": "https://i.ytimg.com/vi/LHoYRNwUG8Y/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "M76H5hRhdDU",
+   "title": "메이사 스킬 미리보기(?) [이터널 리턴] #shrots",
+   "thumbnail": "https://i.ytimg.com/vi/M76H5hRhdDU/mqdefault.jpg",
    "isShort": true
   },
   {
@@ -119,6 +113,12 @@
    "id": "Vrgmu70Gvls",
    "title": "\"링크 스타트\" #이터널리턴 #kcw  #shorts",
    "thumbnail": "https://i.ytimg.com/vi/Vrgmu70Gvls/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "SASe81NzQm8",
+   "title": "얀의 눈물 / [이터널 리턴]",
+   "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
    "isShort": true
   }
  ]
