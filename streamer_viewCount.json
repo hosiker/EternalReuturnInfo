@@ -1,5 +1,5 @@
 {
- "generatedAt": 1798264555176,
+ "generatedAt": 1798290470812,
  "items": [
   {
    "id": "hjVkI_uZFQc",
@@ -74,6 +74,12 @@
    "isShort": true
   },
   {
+   "id": "Omr73BebV_w",
+   "title": "전형적인 쇼타 사냥꾼 #이터널리턴 #이리 #메이사 #선한영향력",
+   "thumbnail": "https://i.ytimg.com/vi/Omr73BebV_w/mqdefault.jpg",
+   "isShort": true
+  },
+  {
    "id": "LHoYRNwUG8Y",
    "title": "[이터널 리턴] 키오스크로 위인을 부를 수 있다",
    "thumbnail": "https://i.ytimg.com/vi/LHoYRNwUG8Y/mqdefault.jpg",
@@ -114,12 +120,6 @@
    "title": "[MV] 이터널 리턴 - 꿈꾸던 스킨을 받았나요? (원곡 : 꿈꾸던 어른이 되었나요?)",
    "thumbnail": "https://i.ytimg.com/vi/lvTHXP2bwKc/mqdefault.jpg",
    "isShort": false
-  },
-  {
-   "id": "SASe81NzQm8",
-   "title": "얀의 눈물 / [이터널 리턴]",
-   "thumbnail": "https://i.ytimg.com/vi/SASe81NzQm8/mqdefault.jpg",
-   "isShort": true
   }
  ]
 }
