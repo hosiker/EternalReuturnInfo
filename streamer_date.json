@@ -1,6 +1,24 @@
 {
- "generatedAt": 1798574373358,
+ "generatedAt": 1798612419335,
  "items": [
+  {
+   "id": "XCGNVc6G1mo",
+   "title": "데비 마를렌 97",
+   "thumbnail": "https://i.ytimg.com/vi/XCGNVc6G1mo/mqdefault.jpg",
+   "isShort": true
+  },
+  {
+   "id": "uytsSLA9tJE",
+   "title": "뭘 좋아할지 몰라서 9명 데려왔습니다 | 이터널 리턴 뉴비 실험체 추천",
+   "thumbnail": "https://i.ytimg.com/vi/uytsSLA9tJE/mqdefault.jpg",
+   "isShort": false
+  },
+  {
+   "id": "PqmpxHehQcE",
+   "title": "우리 조카 장래희망이 이리 스트리머!? #이터널리턴",
+   "thumbnail": "https://i.ytimg.com/vi/PqmpxHehQcE/mqdefault.jpg",
+   "isShort": true
+  },
   {
    "id": "dyS2WDKNGfw",
    "title": "외로운 리오",
@@ -44,6 +62,12 @@
    "isShort": true
   },
   {
+   "id": "6wJQz0gvhQI",
+   "title": "아이템 통제",
+   "thumbnail": "https://i.ytimg.com/vi/6wJQz0gvhQI/mqdefault.jpg",
+   "isShort": false
+  },
+  {
    "id": "uPMt_3rVKMo",
    "title": "앙평 행동 / [이터널 리턴]",
    "thumbnail": "https://i.ytimg.com/vi/uPMt_3rVKMo/mqdefault.jpg",
@@ -54,12 +78,6 @@
    "title": "슴슴한 섬 루치아 [이터널 리턴]",
    "thumbnail": "https://i.ytimg.com/vi/WkoH-pB6Vbo/mqdefault.jpg",
    "isShort": true
-  },
-  {
-   "id": "Po7Qv7s-5tc",
-   "title": "클리어&페일 X 데비&마를렌 대사 모음 [이터널 리턴]",
-   "thumbnail": "https://i.ytimg.com/vi/Po7Qv7s-5tc/mqdefault.jpg",
-   "isShort": false
   },
   {
    "id": "MzcYO96T-Ig",
@@ -102,24 +120,6 @@
    "title": "우리 너무 가까운거같아",
    "thumbnail": "https://i.ytimg.com/vi/YbWWqm88BWE/mqdefault.jpg",
    "isShort": false
-  },
-  {
-   "id": "jdN4RFWc9Ao",
-   "title": "데비 마를렌 94",
-   "thumbnail": "https://i.ytimg.com/vi/jdN4RFWc9Ao/mqdefault.jpg",
-   "isShort": true
-  },
-  {
-   "id": "DWqlajJAUKw",
-   "title": "이리 뽕 차는 순간 '이터널 리턴 시네마틱 매드무비' #49「Eternal Return Cinematic Montage」",
-   "thumbnail": "https://i.ytimg.com/vi/DWqlajJAUKw/mqdefault.jpg",
-   "isShort": false
-  },
-  {
-   "id": "ohHAqUqYgTg",
-   "title": "이터널 리턴 | 밀고 들어간 긴 팀 교전, 상대 템이 너무 좋았다 #shorts",
-   "thumbnail": "https://i.ytimg.com/vi/ohHAqUqYgTg/mqdefault.jpg",
-   "isShort": true
   }
  ]
 }
